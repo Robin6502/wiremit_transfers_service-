@@ -123,6 +123,7 @@ FastAPI provides interactive API documentation:
 Software Engineering Graduate | Backend & Full-Stack Development
 
 Developed with morden tech stack because of their fastness , reliability and easy- follow up for the next developer
+Time spent: About 6+ hours, slightly over the 6-hour guideline. Power/electricity outages and Docker build timeouts cost me time, but all tasks are covered.
 
 GitHub: [Robin6502](https://github.com/Robin6502)
 
