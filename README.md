@@ -122,6 +122,8 @@ FastAPI provides interactive API documentation:
 
 Software Engineering Graduate | Backend & Full-Stack Development
 
+Developed with morden tech stack because of their fastness , reliability and easy- follow up for the next developer
+
 GitHub: [Robin6502](https://github.com/Robin6502)
 
 ---
