@@ -6,7 +6,7 @@ from fastapi import FastAPI, Query
 from app import models, schemas
 from app.database import Base, engine
 from app.fees import calculate_fee
-from app.routers import recipients, transfers
+from app.routers import customers, recipients, transfers, auth
 
 
 @asynccontextmanager
@@ -15,12 +15,34 @@ async def lifespan(app: FastAPI):
     yield
 
 
-app = FastAPI(title="Transfers Service", lifespan=lifespan)
+app = FastAPI(
+    title="Wiremit Transfer Service",
+    description="A REST API for managing customers, recipients and money transfers.",
+    version="1.0.0",
+    lifespan=lifespan
+)
+
+
+# Register API routers
+app.include_router(auth.router)
+app.include_router(customers.router)
 app.include_router(recipients.router)
 app.include_router(transfers.router)
 
 
-@app.get("/fees", response_model=schemas.FeeQuote, tags=["fees"])
-def quote_fee(amount: Decimal = Query(..., ge=10, le=1000, decimal_places=2)):
+# Fee calculation endpoint
+@app.get(
+    "/fees",
+    response_model=schemas.FeeQuote,
+    tags=["fees"]
+)
+def quote_fee(
+    amount: Decimal = Query(..., ge=10, le=1000, decimal_places=2)
+):
     fee = calculate_fee(amount)
-    return schemas.FeeQuote(amount=amount, fee=fee, total=amount + fee)
+
+    return schemas.FeeQuote(
+        amount=amount,
+        fee=fee,
+        total=amount + fee
+    )
