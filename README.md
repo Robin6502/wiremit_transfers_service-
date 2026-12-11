@@ -1,6 +1,6 @@
 # Wiremit Transfers Service
 
-A full-stack money transfer application built with **FastAPI, React, and Docker**. The application provides customer authentication, beneficiary management, money transfer processing, and transaction tracking.
+A full-stack web  money transfer application built with **FastAPI, React, and Docker**. The application provides customer authentication, beneficiary management, money transfer processing, and transaction tracking.
 
 ## Features
 
@@ -120,7 +120,7 @@ FastAPI provides interactive API documentation:
 
 **Robin Munatsirei Tigere**
 
-Software Engineering Graduate | Backend & Full-Stack Development
+Software Engineering Graduate | Full-Stack Development
 
 Developed with morden tech stack because of their fastness , reliability and easy- follow up for the next developer.
 
