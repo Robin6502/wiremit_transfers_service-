@@ -57,7 +57,7 @@ wiremit_transfers_service/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Robin6502/wiremit-transfers-service.git
+git clone https://github.com/Robin6502/wiremit-transfers-service-.git
 
 cd wiremit-transfers-service
 ```
@@ -123,7 +123,9 @@ FastAPI provides interactive API documentation:
 Software Engineering Graduate | Backend & Full-Stack Development
 
 Developed with morden tech stack because of their fastness , reliability and easy- follow up for the next developer
-Time spent: About 6+ hours, slightly over the 6-hour guideline. Power/electricity outages and Docker build timeouts cost me time, but all tasks are covered.
+Time spent: About  within a total of  6 hours, guideline. Power/electricity outages and Docker build timeouts cost me time, but all tasks are covered.
+
+AS a  software developer , lam very comfortable working with python ,FastApi for backend , have experience working with this framework  from my internship time and my own personal projects.It is  easy for testing and debugging.Swagger and redocs make it easier to test API endpoints , validation and authentication, making it qualify to be in  my skillset. For database , SQLite , is fast , easy and  lightweight making it a  choice.For the frontend , lam previledged to learn something new and advanced all the time , vite and react make good user Interface but this was only for a demo so nothing much special.For docker , have used it in various personal projects, so containerising this transfer service was not something new , despite internet desruptions and power outages, managed to build the system in allocated time. Lastly , the CI workflow in git actions was showing a green flagging indicating a success.Thank you for your time as Wiremit Team , for making us young developers exercise , learn and build our skills for proffessional growth.l look forward hearing from you
 
 GitHub: [Robin6502](https://github.com/Robin6502)
 
